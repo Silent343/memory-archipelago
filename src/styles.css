@@ -1,0 +1,14 @@
+:root {
+  --ink: #060a16;
+  --mist: #e6ecff;
+  --glow: #ffd27a;
+  --tide: #4a7fd4;
+  --panel-bg: rgba(6, 10, 22, 0.9);
+  --font-display: 'Sora', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { height: 100%; overflow: hidden; background: var(--ink); color: var(--mist); font-family: var(--font-display); }
+app-root { display: block; height: 100%; }
+button, input, textarea { font-family: inherit; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }

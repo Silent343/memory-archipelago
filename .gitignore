@@ -1,0 +1,48 @@
+# ── Dependencias ──
+/node_modules
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── Build / salida de Angular ──
+/dist
+/tmp
+/out-tsc
+/bazel-out
+
+# ── Caché de Angular CLI ──
+/.angular/cache
+.sass-cache/
+connect.lock
+
+# ── Cobertura de tests ──
+/coverage
+/libpeerconnection.log
+testem.log
+/typings
+
+# ── IDE / editores ──
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.swp
+
+# ── Variables de entorno con secretos ──
+# Nota: environment.ts / environment.prod.ts SÍ se versionan (no traen secretos),
+# pero si algún día metes llaves reales, usa .env y déjalo aquí:
+.env
+.env.*
+!.env.example
+
+# ── Sistema operativo ──
+.DS_Store
+Thumbs.db
